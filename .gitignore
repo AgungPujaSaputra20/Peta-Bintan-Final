@@ -1,0 +1,18 @@
+# Environment & Secret Keys
+.env
+BESTTIME_API_KEY=pri_c0ae46eee43449c6b75fb5f818d726f2
+
+# Virtual Environment
+.venv/
+venv/
+
+# File tidak perlu di-upload
+ngrok.exe
+*.zip
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database lokal (opsional, kalau pakai SQLite)
+instance/

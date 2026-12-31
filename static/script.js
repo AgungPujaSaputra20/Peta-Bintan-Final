@@ -184,10 +184,12 @@ async function fetchDestinasi() {
   const applyBtn = document.getElementById("apply-filter");
   const mapLoading = document.getElementById("map-loading");
 
-  let apiUrl = "/api/search";
-  if (window.location.href.startsWith("blob:") || window.location.protocol === "file:" || (window.location.hostname !== "127.0.0.1" && window.location.hostname !== "localhost")) {
-    apiUrl = "http://127.0.0.1:5000/api/search";
-  }
+  // let apiUrl = "/api/search";
+  // if (window.location.href.startsWith("blob:") || window.location.protocol === "file:" || (window.location.hostname !== "127.0.0.1" && window.location.hostname !== "localhost")) {
+  //   apiUrl = "http://127.0.0.1:5000/api/search";
+  // }
+
+  const apiUrl = "/api/search";
 
   btnText.textContent = "Menganalisis API...";
   btnSpin.classList.remove("hidden");
